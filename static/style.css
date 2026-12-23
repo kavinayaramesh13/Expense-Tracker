@@ -1,27 +1,27 @@
 
 /* General page styling */
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f0f4f8;
+    background: #f3f4f8;
     margin: 0;
     padding: 0;
+    color: #333;
 }
 
 /* Main container */
+
 .container {
-    width: 80%;
-    max-width: 900px;
-    margin: 50px auto;
-    background-color: white;
-    padding: 35px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
     text-align: center;
 }
 
 /* Main heading */
+
 h1 {
-    color: #243b55;
+    color: #263248;
     margin-bottom: 10px;
 }
 
@@ -30,86 +30,150 @@ h1 {
     margin-bottom: 35px;
 }
 
-/* Section headings */
-h2 {
-    color: #34495e;
+/* Common card styling */
+
+.card {
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    text-align: center;
 }
 
-/* Expense form */
-.expense-form {
-    margin-bottom: 40px;
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 22px;
 }
+
+/* Add Expense Card - Green */
+
+.add-card {
+    background-color: #e5f7ed;
+    border-left: 6px solid #27ae60;
+}
+
+.add-card h2 {
+    color: #20864b;
+}
+
+/* Expense List Card - Blue */
+
+.expense-card {
+    background-color: #e8f1ff;
+    border-left: 6px solid #3478db;
+}
+
+.expense-card h2 {
+    color: #2863b5;
+}
+
+/* Summary Card - Purple */
+
+.summary-card {
+    background-color: #f1eaff;
+    border-left: 6px solid #8957d5;
+}
+
+.summary-card h2 {
+    color: #7042b5;
+}
+
+/* Total Card - Yellow */
+
+.total-card {
+    background-color: #fff3d6;
+    border-left: 6px solid #e6a817;
+}
+
+.total-card h2 {
+    color: #a87508;
+}
+
+.total-card h1 {
+    font-size: 35px;
+    color: #d18b00;
+}
+
+.total-card p {
+    color: #8c702e;
+}
+
+/* Form styling */
 
 form {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 12px;
-    margin-top: 20px;
 }
 
 input, select {
     padding: 12px;
     border: 1px solid #ccc;
-    border-radius: 6px;
+    border-radius: 7px;
     font-size: 14px;
+    background: white;
 }
 
-/* Add expense button */
+/* Add button */
+
 button {
-    background-color: #2563eb;
+    background-color: #27ae60;
     color: white;
     border: none;
-    padding: 12px 20px;
-    border-radius: 6px;
+    padding: 12px 22px;
+    border-radius: 7px;
     cursor: pointer;
     font-size: 14px;
+    transition: 0.3s;
 }
 
 button:hover {
-    background-color: #1d4ed8;
+    background-color: #20864b;
+    transform: translateY(-2px);
 }
 
-/* Expense table */
+/* Table styling */
+
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 20px;
+    margin-top: 15px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 th, td {
-    padding: 15px;
-    border-bottom: 1px solid #ddd;
+    padding: 14px;
+    border-bottom: 1px solid #eee;
     text-align: center;
 }
 
 th {
-    background-color: #243b55;
+    background-color: #34495e;
     color: white;
 }
 
+td {
+    color: #444;
+}
+
 tr:hover {
-    background-color: #f5f7fa;
+    background-color: #f7f9fc;
 }
 
-/* Total expenses section */
-.total-box {
-    background-color: #e8f0fe;
-    padding: 15px;
-    margin-top: 25px;
-    border-radius: 8px;
-}
+/* Responsive design */
 
-.total-box span {
-    color: #2563eb;
-}
-
-/* Mobile responsive design */
-@media (max-width: 600px) {
+@media (max-width: 650px) {
 
     .container {
-        width: 88%;
-        padding: 20px;
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .card {
+        padding: 18px 12px;
     }
 
     form {
@@ -117,8 +181,8 @@ tr:hover {
     }
 
     input, select, button {
-        box-sizing: border-box;
         width: 100%;
+        box-sizing: border-box;
     }
 
     table {
@@ -126,6 +190,6 @@ tr:hover {
     }
 
     th, td {
-        padding: 10px 5px;
+        padding: 9px 4px;
     }
 }
