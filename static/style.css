@@ -1,0 +1,131 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container */
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Main heading */
+h1 {
+    color: #243b55;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* Section headings */
+h2 {
+    color: #34495e;
+}
+
+/* Expense form */
+.expense-form {
+    margin-bottom: 40px;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Add expense button */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Expense table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #243b55;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f5f7fa;
+}
+
+/* Total expenses section */
+.total-box {
+    background-color: #e8f0fe;
+    padding: 15px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+.total-box span {
+    color: #2563eb;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+
+    .container {
+        width: 88%;
+        padding: 20px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input, select, button {
+        box-sizing: border-box;
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 10px 5px;
+    }
+}
